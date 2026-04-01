@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travel and Tourism in India</title>
+  <style>
+    /* Global Styles */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f5f5;
+      overflow-x: hidden;
+      background-image: url('assets/images/intro.jpg');
+    }
+
+    /* Header Section */
+    .header {
+      color: orange;
+      text-align: center;
+      padding: 80px 20px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .header h1 {
+      font-size: 4em;
+      font-weight: bold;
+      margin: 0;
+      letter-spacing: 2px;
+      text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+      animation: popIn 1.5s ease-out;
+    }
+
+    .header p {
+      font-size: 1.5em;
+      margin-top: 20px;
+      letter-spacing: 1px;
+      font-weight: 600;
+      text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes popIn {
+      0% {
+        transform: scale(0.8);
+        opacity: 0;
+      }
+
+      50% {
+        transform: scale(1.1);
+        opacity: 0.7;
+      }
+
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    /* Content Section */
+    .content {
+      padding: 20px;
+      text-align: justify;
+    }
+
+    .content h2 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 20px;
+      animation: bounceIn 2s ease;
+    }
+
+    .content p {
+      line-height: 1.8;
+    }
+
+    .content ul {
+      list-style-type: square;
+      margin: 20px 0;
+      padding-left: 20px;
+      line-height: 1.8em;
+    }
+
+    /* Footer Section */
+    .footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 10px 0;
+      margin-top: 20px;
+    }
+
+    /* Animations */
+    @keyframes slideInFromLeft {
+      from {
+        transform: translateX(-100%);
+        opacity: 0;
+      }
+
+      to {
+        transform: translateX(0);
+        opacity: 1;
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes bounceIn {
+      0% {
+        transform: scale(0.3);
+        opacity: 0;
+      }
+
+      50% {
+        transform: scale(1.1);
+        opacity: 0.9;
+      }
+
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .header h1 {
+        font-size: 2.5em;
+      }
+
+      .header p {
+        font-size: 1em;
+      }
+
+      .content {
+        padding: 10px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .header h1 {
+        font-size: 2em;
+      }
+
+      .header p {
+        font-size: 0.9em;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="header">
+    <h1>Welcome to Incredible India</h1>
+    <p>Explore the beauty, culture, and diversity of India</p>
+  </div>
+  <div class="content">
+    <h2>Introduction</h2>
+    <p>
+      Tourism is one of the most significant and fastest-growing industries globally, offering extensive foreign
+      exchange without depleting domestic resources. In India, tourism provides income and employment opportunities for
+      skilled and unskilled workers alike. India's rich culture, secularism, and breathtaking landscapes make it one of
+      the most popular tourist destinations in Asia.
+    </p>
+    <p>
+      From the majestic Himalayan ranges in the north to the serene backwaters in the south, and the picturesque beaches
+      and hill stations, India has something to offer every traveler. By fostering global fraternity and national
+      integration, the tourism sector significantly contributes to India's economy and social harmony.
+    </p>
+    <h2>Highlights</h2>
+    <ul>
+      <a href="pages/heritage.html" target="_blank"><font color="#000000"><li>Heritage sites and monuments in India</li></font></a>
+      <a href="pages/hill.html" target="_blank"><font color="#000000"><li>Hill Stations in India</li></font></a>
+      <a href="pages/wild.html" target="_blank"><font color="#000000"><li>Wild life of India</li></font></a>
+      <a href="pages/pili.html" target="_blank"><font color="#000000"><li>Piligrimage sites in India</li></font></a>
+  </ul>
+  </div>
+  <div class="footer">
+    &copy; 2024 Incredible India | All Rights Reserved
+  </div>
+</body>
+
+</html>
