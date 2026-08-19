@@ -32,5 +32,3 @@ Then, open your browser and navigate to `http://localhost:8000`.
 - **HTML5**: For semantic structuring of the web pages.
 - **CSS3**: For styling, layout, and engaging animations. (Styles are embedded within the HTML files)
 
-## 🧙‍♂️ Author
-[Tushar Mittal](https://github.com/Tushar-Mittal-09)
